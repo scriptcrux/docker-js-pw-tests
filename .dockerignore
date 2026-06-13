@@ -1,0 +1,14 @@
+# Avoid copying the heavy local node dependencies
+node_modules/
+
+# Avoid copying previous test results and HTML reports
+playwright-report/
+test-results/
+.blob-report/
+
+# Avoid copying local environment variables or secrets
+.env
+
+# Avoid copying git configurations
+.git
+.github/
